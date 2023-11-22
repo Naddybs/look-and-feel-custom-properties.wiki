@@ -16,7 +16,8 @@ Hierdoor wordt je code flexibeler, makkelijker te onderhouden en begrijpelijker.
 Je kunt een custom property maken met de '--'(dubbele streepjes) voorvoegsel. Hier is een voorbeeld:
 
 ``` CSS
-      :root{
+
+      :root {
        --primary-color: pink;
        --font-size: 16px;
    } 
