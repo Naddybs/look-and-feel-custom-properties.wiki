@@ -7,7 +7,7 @@ In deze fase onderzoek ik het gebruik van custom properties in css. Ik ga stap v
 ### Wat zijn custom properties?
 Met custom properties, ook wel CSS-variabelen genoemd, kun je waarden definiëren die je op meerder plekken in je css kunt hergebruiken. 
 
-Het zijn net labels waaraan je waarden toewijst. Deze labels kun je vervolgens op verschillende plaatsen in je CSS code. gebruiken. het mooie hiervan is dat als je besluit de waarde van zo'n label te veranderen, die verandering automatisch op alle plaatsen wordt doorgevoerd waar je dat specifieke label hebt gebruikt.
+Het zijn net labels waaraan je waarden toewijst. Deze labels kun je vervolgens op verschillende plaatsen in je CSS code te herbruiken. het mooie hiervan is dat als je besluit de waarde van zo'n label te veranderen, die verandering automatisch op alle plaatsen wordt doorgevoerd waar je dat specifieke label hebt gebruikt.
 
 Hierdoor wordt je code flexibeler, makkelijker te onderhouden en begrijpelijker.
 
