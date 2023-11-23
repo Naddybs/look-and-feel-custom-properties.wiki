@@ -1,4 +1,4 @@
-# Analysefase 🔍
+# Analysefase custom properties
 
 ## Custom properties in css
 In deze fase onderzoek ik het gebruik van custom properties in css. Ik ga stap voor stap uitleggen wat custom properties zijn, hoe je ze. kunt gebruiken en waarom ze handig zijn.
