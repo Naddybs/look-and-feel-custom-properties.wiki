@@ -139,10 +139,10 @@ Ik heb de custom properties gedefinieerd in de ':root' pseudo class. Als je name
 --Primary-clr-blue: #0071B3;
 --Primary-clr-black: #333333;
 
---secundairy-clr-brown: #53241B;
---secundairy-clr-ltblue: #478BB3;
---secundairy-clr-yellow: #F8C463;
---secundairy-clr-green: #F8C463;
+--secundary-clr-brown: #53241B;
+--secundary-clr-ltblue: #478BB3;
+--secundary-clr-yellow: #F8C463;
+--secundary-clr-green: #F8C463;
 
 --shades-clr-gray1: #EDEDED;
 --shades-clr-gray2: #CCCCCC;
