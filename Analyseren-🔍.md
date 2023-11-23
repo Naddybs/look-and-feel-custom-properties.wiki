@@ -146,28 +146,79 @@ Ik heb de custom properties gedefinieerd in de ':root' pseudo class. Als je name
 }
 
 ```
-> Gebruik custom properties in stijlregels:
-```CSS
-body {
-background-color: var(--primary-clr-orange);
-}
-
+> Gebruik custom properties in stijlregels
+_HTML voorbeeld_
 ```HTML
 <body>
 <!-- inhoud van de pagina -->
 </body>
 ```
+```CSS
+body {
+background-color: var(--primary-clr-orange);
+}
+
 
 2. Typografie:
 
 Het lettertype Proxima Nova is belangrijk in de Funda Huisstijl. Verschillende varianten worden gebruikt voor diverse tekstelementen, zoals body teksten en koppen.
 
+> Definieer custom properties in de ':root'
 ```CSS
 :root {
 --fontfam-body: 'Proxima Nova Regular', sans-serif;
 --fontfam-headings: 'Proxima Nova SemiBold', sans-serif;
+--font-size-h1: 24px;
 --line-height-text: 1.5;
 }
+> Gebruik custom properties in stijlregels
+_HTML voorbeeld_
+```HTML
+<body>
+<h1>Funda living styleguide</h1>
+<--! inhoud van de pagina -->
+</body>
+
+```CSS
+body {
+font-family: var(--fontfam-body);
+line-height: var(--line-height-text);
+
+}
+
+h1 {
+font-family: var(--fontfam-headings);
+font-size: var(font-size-h1);
+<--! color: var(shades-clr-black); uit het vorige voorbeeld -->
+}
+
+3. Knopeigenschappen:
+De kleuren van knoppen van funda zijn niet alleen visueel aantrekkelijk, maar hebben ook een strategisch doel gericht op specifieke doelgroepen. De kleuren oranje en blauw hebben elk een specifieke associatie en worden daarom toepasselijk gebruikt. Oranje voor wonen en blauw voor het zakelijke.
+
+> Definieer custom properties in de ':root'
+
+```CSS
+:root {
+--button-bg-clr-orange: #F7A100;
+--button-bg-clr-blue: #0071B3;
+--button-txt-clr-white: #FFFFFF;
+--button-border-radius: 2px;
+}
+```
+> Gebruik custom properties in stijlregels
+```HTML
+<button class="orange"> Klik hier</button>
+```
+```CSS
+button.oranje {
+background-color: var(--button-bg-clr-orange);
+color: var(--button-txt-xlr-white);
+border-radius: var(--button-border-radius);
+}
+
+Door deze stappen toe te voegen, krijg je niet alleen controle over de kleuren en lettertypes, maar ook over andere eigenschappen zoals; 'border-radius', 'line-height' en 'font-size'. Deze custom properties maken het gemakkelijk om consistentie te behouden en wijzigingen door te voeren in de stijl van je website.
+
+
 
 
 
