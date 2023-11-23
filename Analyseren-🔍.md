@@ -188,8 +188,7 @@ line-height: var(--line-height-text);
 
 h1 {
 font-family: var(--fontfam-headings);
-font-size: var(font-size-h1);
-<--! color: var(shades-clr-black); uit het vorige voorbeeld -->
+font-size: var(--font-size-h1);
 }
 ```
 3. Knopeigenschappen
