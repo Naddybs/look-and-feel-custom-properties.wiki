@@ -103,6 +103,27 @@ Funda maakt gebruik van een herkenbaar kleurenpalet dat wij hebben overgenomen. 
 
 In de huidige code van de living styleguide hebben wij de kleuren zo weergegeven in de HTML. Aangezien deze kleuren zich vaker herhalen is het daarom handig om in plaats daarvan custom properties toe te voegen (DRY). 
 
+> Huidige code
+```CSS
+<h3 class="colors-h3">Primaire kleuren</h3> 
+      <div class="color-sample" style="background-color: #f7A100">
+      <div class="color-sample" style="background-color: #FFFFFF;">
+      <div class="color-sample" style="background-color: #0071B3;">
+      <div class="color-sample" style="background-color: #333333;">
+
+      <h3 class="colors-h3">Secundaire kleuren</h3>
+      <div class="color-sample" style="background-color: #53241b">
+      <div class="color-sample" style="background-color: #478bb3">
+      <div class="color-sample" style="background-color: #f8c463">
+      <div class="color-sample" style="background-color: #66ba96">
+
+      <h3 class="colors-h3">Grijstinten</h3>
+      <div class="color-sample" style="background-color: #EDEDED;">
+      <div class="color-sample" style="background-color: #CCCCCC;">
+      <div class="color-sample" style="background-color: #666666;">
+      <div class="color-sample" style="background-color: #333333;">
+```
+> veranderd in custom properties
 ``` CSS
 :root {
 --Primary-clr-orange: #F7A100;
