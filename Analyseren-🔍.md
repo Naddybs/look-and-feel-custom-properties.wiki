@@ -100,11 +100,14 @@ Bij het maken van de interface inventory voor onze living styleguide hebben wij 
 
 Funda maakt gebruik van een herkenbaar kleurenpalet dat wij hebben overgenomen. Met name oranje, blauw bruin wit en zwart. Dit zijn de hoofdkleuren, verder maken wij gebruik van secundaire kleuren om deze te ondersteunen en grijstinten voor tekst en interface ondersteuning. Elk van deze kleuren dragen bij aan de visuele identiteit van Funda.
 
+
+In de huidige code van de living styleguide hebben wij de kleuren zo weergegeven in de HTML. Aangezien deze kleuren zich vaker herhalen is het daarom handig om in plaats daarvan custom properties toe te voegen (DRY). 
+
 ``` CSS
 :root {
 --Primary-clr-orange: #F7A100;
 --Primary-clr-white: #FFFFFF;
---Primary-clr-blue: ##0071B3;
+--Primary-clr-blue: #0071B3;
 --Primary-clr-black: #333333;
 
 --secundairy-clr-brown: #53241B;
