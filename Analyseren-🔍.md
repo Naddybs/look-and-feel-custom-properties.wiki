@@ -124,6 +124,11 @@ In de huidige code van de living styleguide hebben wij de kleuren zo weergegeven
       <div class="color-sample" style="background-color: #666666;">
       <div class="color-sample" style="background-color: #333333;">
 ```
+
+hier is een voorbeeld van onze huidige CSS code waarbij te zien is dat dezelfde kleuren herhaalt worden waardoor de code erg lang is.
+<img width="500" alt="Schermafbeelding 2023-11-23 om 21 56 58" src="https://github.com/Naddybs/look-and-feel-custom-properties/assets/144009698/11aefc1a-52e4-4262-b37a-ac95b3690ff5">
+
+
 > Definieer custom properties in ':root'
 
 Ik heb de custom properties gedefinieerd in de ':root' pseudo class. Als je namelijk de custom properties binnen de root pseudo class definieert, zijn ze beschikbaar voor alle elementen in de css bestand. Deze kan je dus overal gebruiken.
