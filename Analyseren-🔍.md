@@ -108,13 +108,13 @@ Funda maakt gebruik van een herkenbaar kleurenpalet dat wij hebben overgenomen. 
 --Primary-clr-black: #333333;
 
 --secundairy-clr-brown: #53241B;
---secundairy-clr-lt.blue: #478BB3;
+--secundairy-clr-ltblue: #478BB3;
 --secundairy-clr-yellow: #F8C463;
---secundairy-clr-lt.green: #F8C463;
+--secundairy-clr-green: #F8C463;
 
---shades-clr-lt.gray: #EDEDED;
---shades-clr-lt.gray2: #CCCCCC;
---shades-clr-gray: #666666;
+--shades-clr-gray1: #EDEDED;
+--shades-clr-gray2: #CCCCCC;
+--shades-clr-gray3: #666666;
 --shades-clr-black: #333333;
 
 ```
