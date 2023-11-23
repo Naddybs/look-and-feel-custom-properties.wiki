@@ -192,7 +192,8 @@ font-size: var(font-size-h1);
 <--! color: var(shades-clr-black); uit het vorige voorbeeld -->
 }
 ```
-3. Knopeigenschappen:
+3. Knopeigenschappen
+
 De kleuren van knoppen van funda zijn niet alleen visueel aantrekkelijk, maar hebben ook een strategisch doel gericht op specifieke doelgroepen. De kleuren oranje en blauw hebben elk een specifieke associatie en worden daarom toepasselijk gebruikt. Oranje voor wonen en blauw voor het zakelijke.
 
 > Definieer custom properties in de ':root'
