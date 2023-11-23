@@ -92,6 +92,37 @@ Hierdoor wordt niet allen de achtegrondkleur en de tekstgrootte beinvloed, maar 
 
 Het principe van DRY houdt in dat je herhalingen in je code minimaliseert. Met custom properties kun je dit principe toepassen door herbruikbare waarden te definiëren en deze op meerdere plaatsen te gebruiken. Hierdoor wordt je CSS korter, overzichtelijker en gemakkelijker te onderhouden.
       
+## Integratie van de Funda huisstijl in de livingstyleguide met gebruik van custom properties
+
+Bij het maken van de interface inventory voor onze living styleguide hebben wij geanalyseerd dat Funda's huisstijl zich kenmerkt door een doelbewuste en consistente toepassing van kleuren, typografie  en knopeigenschappen. Hieronder ga ik deze kenmerken verder uitwerken en integreren in een living styleguide met custom properties.
+
+1. Kleurenpalet:
+
+Funda maakt gebruik van een herkenbaar kleurenpalet dat wij hebben overgenomen. Met name oranje, blauw bruin wit en zwart. Dit zijn de hoofdkleuren, verder maken wij gebruik van secundaire kleuren om deze te ondersteunen en grijstinten voor tekst en interface ondersteuning. Elk van deze kleuren dragen bij aan de visuele identiteit van Funda.
+
+``` CSS
+:root {
+--Primary-clr-orange: #F7A100;
+--Primary-clr-white: #FFFFFF;
+--Primary-clr-blue: ##0071B3;
+--Primary-clr-black: #333333;
+
+--secundairy-clr-brown: #53241B;
+--secundairy-clr-lt.blue: #478BB3;
+--secundairy-clr-yellow: #F8C463;
+--secundairy-clr-lt.green: #F8C463;
+
+--shades-clr-lt.gray: #EDEDED;
+--shades-clr-lt.gray2: #CCCCCC;
+--shades-clr-gray: #666666;
+--shades-clr-black: #333333;
+
+```
+
+
+
+
+
 
 
 
