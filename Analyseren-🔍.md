@@ -124,7 +124,7 @@ In de huidige code van de living styleguide hebben wij de kleuren zo weergegeven
       <div class="color-sample" style="background-color: #666666;">
       <div class="color-sample" style="background-color: #333333;">
 ```
-> toepassen custom properties
+> Definieer custom properties in ':root'
 
 Ik heb de custom properties gedefinieerd in de ':root' pseudo class. Als je namelijk de custom properties binnen de root pseudo class definieert, zijn ze beschikbaar voor alle elementen in de css bestand. Deze kan je dus overal gebruiken.
 ``` CSS
@@ -146,6 +146,18 @@ Ik heb de custom properties gedefinieerd in de ':root' pseudo class. Als je name
 }
 
 ```
+> Gebruik custom properties in stijlregels:
+```CSS
+body {
+background-color: var(--primary-clr-orange);
+}
+
+```HTML
+<body>
+<!-- inhoud van de pagina -->
+</body>
+```
+
 2. Typografie:
 
 Het lettertype Proxima Nova is belangrijk in de Funda Huisstijl. Verschillende varianten worden gebruikt voor diverse tekstelementen, zoals body teksten en koppen.
