@@ -144,7 +144,8 @@ Door deze stappen toe te voegen, krijg je niet alleen controle over de kleuren e
 
 <img width="919" alt="Schermafbeelding 2023-11-24 om 10 11 21" src="https://github.com/Naddybs/look-and-feel-custom-properties/assets/144009698/d646a447-9f51-487c-84aa-f4c8e67da443">
 
-<img width="919" alt="Schermafbeelding 2023-11-24 om 10 11 21" src="https://github.com/Naddybs/look-and-feel-custom-properties/assets/144009698/c1db85c8-07ec-4843-a760-c6745aa8f24c">
+
+<img width="734" alt="Schermafbeelding 2023-11-24 om 10 29 29" src="https://github.com/Naddybs/look-and-feel-custom-properties/assets/144009698/266a4971-078c-4f6e-a031-5456d2f2af54">
 
 
 <img width="889" alt="Schermafbeelding 2023-11-24 om 10 14 36" src="https://github.com/Naddybs/look-and-feel-custom-properties/assets/144009698/dcdbdeb4-efd7-4593-a1c2-4d04c33aaf63">
