@@ -1,2 +1,0 @@
-# Ontwerpfase custom properties
-
