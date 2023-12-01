@@ -8,3 +8,5 @@ Belangrijk was mijn uitleg over hoe ik deze visuele elementen met custom propert
 
 Na de presentatie kreeg ik waardevolle feedback van mijn teamgenoten, waarbij ze benadrukten dat mijn presentatie rustig en goed navolgbaar was. Ze stelden vragen over de daadwerkelijke toepassing van mijn ontwerp, wat ik bevestigde met de implementatie in de code. Persoonlijk was ik zenuwachtig, maar ik ben erin geslaagd alles wat ik wilde overbrengen duidelijk te verwoorden. (issues als bewijs toevoegen)
 
+Ondanks mijn fysieke afwezigheid kon ik dankzij Teams mijn scherm delen, de schets van de opbouw van de website presenteren en uitleg geven over mijn ontwerpbeslissingen.
+
